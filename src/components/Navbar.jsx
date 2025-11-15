@@ -6,7 +6,7 @@ import { assets } from '../assets/assets.js'
 const Navbar = () => {
     const {setShowUserForm, setSearchQuery, searchQuery, navigate}= useContext(AppContext);
     useEffect(()=> {
-        if(searchQuery.length > 0) {
+        if(searchQuery.trim().length > 0) {
             navigate('/manage')
         }
     }, [searchQuery])
