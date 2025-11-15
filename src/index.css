@@ -1,0 +1,7 @@
+@import "tailwindcss";
+a.active hr {
+  display: block;
+}
+a.active {
+  color: #00c950;
+}
